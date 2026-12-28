@@ -68,7 +68,7 @@ jobs:
           fi
 
       - name: 📧 Send notification email
-        uses: dawidd6/action-send-mail@v24
+        uses: dawidd6/action-send-mail@v25
         with:
           server_address: smtp.gmail.com
           server_port: 465
